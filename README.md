@@ -15,7 +15,7 @@ Currently looking for my first professional opportunity in web development.
 `PHP` `Python` `Java`
 
 **Databases**
-`SQL` `MySQL`
+`SQL` `MySQL` `PostgreSQL`
 
 **Tools**
 `Git` `GitHub` `Figma`
